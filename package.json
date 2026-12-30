@@ -18,9 +18,6 @@
   "author": {
     "name": "Sunil Wang"
   },
-  "devDependencies": {
-    "koa": "^2.16.4"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sunilwang/koa-server-timestamp.git"

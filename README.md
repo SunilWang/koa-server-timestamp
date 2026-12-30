@@ -51,6 +51,10 @@ This is a function that formats timestamps.
 
 ## Examples
 
+These examples use the Koa v2 installation from your application. The
+middleware itself does not install Koa. In your application, replace
+`require('./')` with `require('koa-server-timestamp')`.
+
 ### default
 
 ```js
@@ -134,7 +138,16 @@ app.listen(3000);
 ```
 
 ## Full Example
-Check [this repo](https://github.com/SunilWang/koa-server-timestamp/blob/master/example.js) for full example with `Koa v2`.
+To run [example.js](https://github.com/SunilWang/koa-server-timestamp/blob/master/example.js)
+from a fresh checkout, point Node at an existing Koa v2 application's
+`node_modules` directory:
+
+```sh
+NODE_PATH=/path/to/your-app/node_modules node example.js
+```
+
+In another terminal, run `curl -i http://127.0.0.1:3000/` to check the
+default, custom and formatted timestamp headers.
 
 ## License
 
